@@ -10,7 +10,8 @@ def heapify(array, i, n):
         return
     else:
         array[i], array[largest] = array[largest], array[i]
-        test(array, largest, n)
+        heapify(array, largest, n)
+
 def heap_sort(array):
     lenght = len(array)
     for j in range((lenght // 2) - 1, -1, -1):
